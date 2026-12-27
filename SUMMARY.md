@@ -10,4 +10,5 @@
 ## HTB Machines
 
 * [Cap](writeups/htb/machines/cap/README.md)
+* [Meow](writeups/htb/machines/Meow/Meow.md)
 
