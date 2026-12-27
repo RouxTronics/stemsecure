@@ -9,10 +9,7 @@
 
 ## HTB Machines
 
-### Easy
-
-* [Cap](writeups/htb/machines/cap/README.md)
-
-### Medium
-* [Meow](writeups/htb/machines/Meow/Meow.md)
-
+* [Very Easy](writeups/htb/machines/very-easy.md)
+  * [Meow](writeups/htb/machines/Meow/Meow.md)
+* [Easy](writeups/htb/machines/easy.md)
+  * [Cap](writeups/htb/machines/cap/README.md)
