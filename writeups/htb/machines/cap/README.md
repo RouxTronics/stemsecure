@@ -18,6 +18,8 @@ tags:
   - easy
 publish: false
 ---
+
+# Cap
 # Synopsis
 
 <img src="./attachments/Cap.png" width="200" height="200">
@@ -455,9 +457,9 @@ tmux kill-server
 | 4    | What is the ID of the PCAP file that contains sensative data?                                                                                                                             | 0                                |
 | 5    | Which application layer protocol in the pcap file can the sensetive data be found in?                                                                                                     | ftp                              |
 | 6    | We've managed to collect nathan's FTP password. On what other service does this password work?                                                                                            | ssh                              |
-| 7    | **User Flag**:Submit the flag located in the nathan user's home directory.                                                                                                                | <redacted> |
+| 7    | **User Flag**:Submit the flag located in the nathan user's home directory.                                                                                                                | [redacted] |
 | 8    | What is the full path to the binary on this machine has special capabilities that can be abused to obtain root privileges?                                                                | /usr/bin/python3.8               |
-| 9    | **Root Flag**:Submit the flag located in root's home directory.                                                                                                                           | <redacted> |
+| 9    | **Root Flag**:Submit the flag located in root's home directory.                                                                                                                           | [redacted] |
 
 ---
 # Conclusion
