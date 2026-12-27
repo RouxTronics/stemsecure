@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: STEMSecure
+  structure:
+    - type: space
+      key: space-stemsecure
+      title: STEMSecure
+      path: notes
+      default: true
+      content:
+        directory: ./
