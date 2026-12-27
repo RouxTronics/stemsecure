@@ -9,7 +9,11 @@
 
 ## HTB Machines
 
-* [Very Easy](writeups/htb/machines/very-easy.md)
+* [Linux](writeups/htb/machines/windows.md)
   * [Meow](writeups/htb/machines/Meow/Meow.md)
-* [Easy](writeups/htb/machines/easy.md)
   * [Cap](writeups/htb/machines/cap/README.md)
+* [Windows](writeups/htb/machines/easy.md)
+    * [Driver](writeups/htb/machines/Driver/Driver.md)
+
+
+    

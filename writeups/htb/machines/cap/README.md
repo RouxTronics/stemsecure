@@ -21,8 +21,6 @@ tags:
 
 # Cap
 
-## Cap
-
 ## Synopsis
 
 <img src="../../../../.gitbook/assets/Cap.png" alt="" height="200" width="200">
