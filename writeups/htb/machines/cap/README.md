@@ -27,13 +27,11 @@ tags:
 
 <img src="../../../../.gitbook/assets/Cap.png" alt="" height="200" width="200">
 
-> \[!INFO]
+> \[!NOTE]
 >
 > * **Foothold:** IDOR on `/data/{id}` → download `0.pcap` → extract plaintext FTP credentials (`nathan:Buck3tH4TF0RM3!`)
 > * **Access:** Credential reuse on SSH → shell as `nathan`
-> * **PrivEsc:** `cap_setuid` on `/usr/bin/python3.8` → `os.setuid(0)` → root shell
-
-\#test
+> * **PrivEsc:** `cap_setuid` on `/usr/bin/python3.8` → `os.setuid(0)` → root shellt
 
 | Machine    | Cap                      |
 | ---------- | ------------------------ |
