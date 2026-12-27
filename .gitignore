@@ -1,0 +1,7 @@
+.env
+loot/
+*.ovpn
+*.kdbx
+__pycache__/
+.obsidian/
+.DS_Store
