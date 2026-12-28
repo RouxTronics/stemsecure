@@ -1,8 +1,6 @@
-# Writeups
+# Hack The Box 
 
-## Hack The Box 
-
-### HTB Machines
+## HTB Machines
 
 | Machine | OS | Difficulty|
 | --- | --- | --- |
