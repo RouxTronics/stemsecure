@@ -200,4 +200,4 @@ SSH_AUTH_SOCK=/tmp/ssh-xxx/agent.xxx ssh <user>@<next_host>
 
 ---
 
-*[← Back to Index](README.md)*
+*[← Back to Index](./README.md)*

@@ -200,8 +200,4 @@ The published [writeup](../../writeups/README.md) is the version written afterwa
 
 ---
 
-
-*[← Back to Index](field-manual/methodology/README.md)*
-
-
-*[← Back to Home](./README.md)*
+*[← Back to Index](./README.md)*

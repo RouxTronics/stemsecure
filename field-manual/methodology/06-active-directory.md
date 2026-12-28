@@ -279,4 +279,4 @@ nxc winrm $TARGET -u <user> -p <pass> -x "whoami"
 
 ---
 
-*[← Back to Index](README.md)*
+*[← Back to Index](./README.md)*

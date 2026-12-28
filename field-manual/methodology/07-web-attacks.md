@@ -289,3 +289,5 @@ Send two requests to Comparer tab
 - [ ] Command injection tested on OS-interacting inputs
 
 ---
+
+*[← Back to Index](./README.md)*
