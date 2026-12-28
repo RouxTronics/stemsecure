@@ -18,10 +18,10 @@
 
 ## Tools
 
-* [Tool Index](field-manual/tools/README.md)
+* [NMap](field-manual/tools/nmap.md)
 
 ## Writeups
-* [Linux](writeups/htb/machines/README.md)
+* [HTB-Machines](writeups/htb/machines/README.md)
   * [Linux](writeups/htb/machines/Linux/README.md)
     * [Meow](writeups/htb/machines/Meow/Meow.md)
     * [Cap](writeups/htb/machines/Cap/Cap.md)
