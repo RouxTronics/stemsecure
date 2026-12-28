@@ -9,8 +9,8 @@
 
 ## HTB Machines
 
-* [Linux](writeups/htb/machines/Linux.md)
+* [Linux](htb-machines/linux/README.md)
   * [Meow](writeups/htb/machines/Meow/Meow.md)
   * [Cap](writeups/htb/machines/Cap/Cap.md)
-* [Windows](writeups/htb/machines/Windows.md)
-    * [Driver](writeups/htb/machines/Driver/Driver.md)
+* [Windows](htb-machines/windows/README.md)
+  * [Driver](writeups/htb/machines/Driver/Driver.md)
