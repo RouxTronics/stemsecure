@@ -1,13 +1,13 @@
-# Tool Index
+# Tools
 
-One line per tool: what it's for, and the command you'd actually reach for. Full usage for each lives in the [Field Manual](../methodology/README.md) phase pages — this is the lookup table.
+One line per tool: what it's for, and the command you'd actually reach for. Full usage for each lives in the [Field Manual](../README.md) phase pages — this is the lookup table.
 
 ## Recon
 
 | Tool | Purpose | Canonical command |
 | --- | --- | --- |
 | rustscan | Fast full-port TCP sweep | `rustscan -a $TARGET -r 1-65535 -t 10000 --ulimit 6500 -- -Pn` |
-| nmap | Service/version detection, NSE scripts | `nmap -sC -sV -vv -p $PORTS $TARGET` |
+| [NMap](nmap.md) | Service/version detection, NSE scripts | `nmap -sC -sV -vv -p $PORTS $TARGET` |
 | feroxbuster | Recursive directory brute force | `feroxbuster -u http://$DOMAIN -w raft-medium-directories.txt` |
 | gobuster | Directory/vhost/DNS brute force | `gobuster dir -u http://$DOMAIN -w big.txt` |
 | ffuf | Fast fuzzing (dirs, vhosts, params) | `ffuf -u http://$DOMAIN/FUZZ -w wordlist.txt` |
@@ -75,4 +75,4 @@ One line per tool: what it's for, and the command you'd actually reach for. Full
 | Tool | Purpose |
 | --- | --- |
 | SysReptor | Finding/report drafting, CVSS calculator, PDF rendering |
-| Obsidian | Live engagement notes during the test, from the template in [10 - Reporting](../methodology/10-reporting.md) |
+| Obsidian | Live engagement notes during the test |

@@ -188,16 +188,3 @@ SSH_AUTH_SOCK=/tmp/ssh-xxx/agent.xxx ssh <user>@<next_host>
 ```
 
 ---
-
-## Checklist — Lateral Movement Complete?
-
-- [ ] All credential material on current host found
-- [ ] NTLM hashes / plaintext creds extracted if possible
-- [ ] All discovered creds tested against all reachable hosts
-- [ ] New hosts added to scope and fully enumerated
-- [ ] Network diagram updated
-- [ ] Each lateral movement path documented in SysReptor
-
----
-
-*[← Back to Index](./README.md)*

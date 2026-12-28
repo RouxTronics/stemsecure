@@ -272,22 +272,3 @@ Send two requests to Comparer tab
 ```
 
 ---
-
-## Web Checklist
-
-- [ ] All directories and files enumerated
-- [ ] All vhosts discovered
-- [ ] All parameters tested for injection
-- [ ] SQLi tested — manual first, SQLMap second
-- [ ] IDOR tested on every ID-bearing endpoint, read and write
-- [ ] SSTI tested where user input reaches a template
-- [ ] XSS tested on all input fields
-- [ ] File upload tested — extension and content-type bypass
-- [ ] SSRF tested on URL parameters
-- [ ] LFI/RFI tested on file parameters
-- [ ] XXE tested on XML inputs
-- [ ] Command injection tested on OS-interacting inputs
-
----
-
-*[← Back to Index](./README.md)*

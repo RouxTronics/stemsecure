@@ -1,3 +1,0 @@
-# Windows
-
-Retired Windows writeups.

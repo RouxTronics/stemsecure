@@ -199,16 +199,3 @@ ssh <user>@$TARGET
 ```
 
 ---
-
-## Checklist — Password Attacks Complete?
-
-- [ ] Hash type identified correctly
-- [ ] Default credentials tried first
-- [ ] Targeted wordlist tried before rockyou
-- [ ] Lockout policy checked before spraying
-- [ ] All cracked creds tested against all services
-- [ ] Findings documented in SysReptor
-
----
-
-*[← Back to Index](./README.md)*

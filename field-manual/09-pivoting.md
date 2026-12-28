@@ -207,16 +207,3 @@ proxychains nmap -sT -Pn -p 80,443,22,445 172.16.1.10
 ```
 
 ---
-
-## Checklist — Pivoting Complete?
-
-- [ ] All interfaces on pivot host identified
-- [ ] Internal network segments mapped
-- [ ] Tunnel established and tested
-- [ ] Internal host enumeration complete via tunnel
-- [ ] Network diagram drawn in Obsidian / Excalidraw
-- [ ] Each internal host approached with full recon cycle
-
----
-
-*[← Back to Index](./README.md)*

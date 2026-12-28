@@ -1,8 +1,6 @@
 # 01 · Recon & Enumeration
 
 > Phase goal: Map every open port, identify every service and version, find every web entry point.
-> Do NOT move to foothold until enumeration is exhausted.
-
 ---
 
 ## Methodology
@@ -227,18 +225,3 @@ dig -x $TARGET @$TARGET
 ```
 
 ---
-
-## Checklist — Recon Complete?
-
-- [ ] All TCP ports scanned
-- [ ] UDP top 200 scanned
-- [ ] All services version-identified
-- [ ] Web directories enumerated
-- [ ] Vhosts/subdomains checked
-- [ ] Parameters fuzzed on interesting endpoints
-- [ ] Each service manually poked
-- [ ] Pre-Attack Hypothesis written
-
----
-
-*[← Back to Index](./README.md)*

@@ -1,12 +1,11 @@
 # Writeups
 
-Retired Hack The Box machines, challenges, and Sherlocks. Only content for **retired** targets goes here — active-machine/challenge solutions are against HTB's ToS.
+## Hack The Box 
 
-```
-writeups/htb/
-  machines/<Machine>/README.md      # phase-tagged writeup (mirrors field-manual phases)
-  challenges/<Challenge>/README.md
-  sherlocks/<Sherlock>/README.md
-```
+### HTB Machines
 
-Each writeup starts from the [Obsidian engagement template](../field-manual/methodology/10-reporting.md#obsidian-engagement-note-template), gets filled in live during the engagement, then gets polished and copied here once the target retires.
+| Machine | OS | Difficulty|
+| --- | --- | --- |
+| [cap](writeups/htb/machines/Cap/Cap.md) | Linux | Easy |
+| [Driver](writeups/htb/machines/Driver/Driver.md) | Windows | Easy |
+| [Meow](writeups/htb/machines/Meow/Meow.md) | Linux  | Very Easy |

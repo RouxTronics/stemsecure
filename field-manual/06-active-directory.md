@@ -264,19 +264,3 @@ nxc winrm $TARGET -u <user> -p <pass> -x "whoami"
 ```
 
 ---
-
-## Checklist — AD Complete?
-
-- [ ] BloodHound data collected and imported
-- [ ] Attack path to DA identified
-- [ ] Kerberoastable / ASREPRoastable accounts checked
-- [ ] ACL misconfigs checked
-- [ ] AD CS templates checked (`certipy find -vulnerable`)
-- [ ] DA credentials obtained
-- [ ] DCSync run — krbtgt hash dumped
-- [ ] Domain Admin shell obtained
-- [ ] All findings documented in SysReptor
-
----
-
-*[← Back to Index](./README.md)*

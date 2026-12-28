@@ -118,17 +118,5 @@ Useful the moment a foothold gives restricted command execution (e.g. a limited 
 | python/python3 | `python -c 'import os; os.system("/bin/sh")'` |
 | awk | `awk 'BEGIN {system("/bin/sh")}'` |
 
----
-
-## Checklist — Foothold Complete?
-
-- [ ] Hypothesis written down before touching exploits
-- [ ] Exploit source reviewed before running
-- [ ] Default creds tried before any brute force
-- [ ] Shell obtained and immediately stabilised
-- [ ] Vector documented (what, why it worked)
-- [ ] user.txt / initial proof captured
 
 ---
-
-*[← Back to Index](./README.md)*

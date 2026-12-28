@@ -245,19 +245,3 @@ Get-ScheduledTask | where {$_.TaskPath -notlike "\Microsoft*"} | ft TaskName,Tas
 ```
 
 ---
-
-## Checklist — PrivEsc Complete?
-
-- [ ] linpeas/winpeas output reviewed fully
-- [ ] sudo -l / whoami /priv checked
-- [ ] SUID / token privileges checked
-- [ ] Cron / scheduled tasks checked
-- [ ] Credentials hunted
-- [ ] Root/SYSTEM shell obtained
-- [ ] Root flag captured — /root/root.txt or C:\Users\Administrator\Desktop\root.txt
-- [ ] Vector documented in SysReptor finding
-- [ ] Screenshot of root/SYSTEM shell taken
-
----
-
-*[← Back to Index](./README.md)*

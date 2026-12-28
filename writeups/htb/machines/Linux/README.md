@@ -1,3 +1,0 @@
-# Linux
-
-Retired Linux writeups.

