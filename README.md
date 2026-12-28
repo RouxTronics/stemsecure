@@ -5,6 +5,7 @@ description: "STEMSecure pentest field manual, tool index, and HTB/CTF writeups"
 Pentest field manual, tool index, certification prep notes, and writeups of retired Hack The Box machines and finished challenges.
 
 ## Start here
+
 * [Field Manual](field-manual/methodology/README.md) — phase-by-phase pentest methodology (pre-engagement through reporting)
 * [Tools](field-manual/tools/README.md) — one-line purpose + canonical command per tool
 * [Writeups](writeups/README.md) — retired HTB machines, challenges, Sherlocks
