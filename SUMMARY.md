@@ -4,6 +4,7 @@
 
 ## Field Manual
 
+* [Methodology Overview](field-manual/methodology/README.md)
 * [00 - Pre-Engagement](field-manual/methodology/00-pre-engagement.md)
 * [01 - Recon & Enumeration](field-manual/methodology/01-recon.md)
 * [02 - Foothold](field-manual/methodology/02-foothold.md)
@@ -18,10 +19,13 @@
 
 ## Tools
 
-* [NMap](field-manual/tools/nmap.md)
+* [Tool Index](field-manual/tools/README.md)
+* [Nmap](field-manual/tools/nmap.md)
 
 ## Writeups
-* [HTB-Machines](writeups/htb/machines/README.md)
+
+* [Overview](writeups/README.md)
+* [HTB Machines](writeups/htb/machines/README.md)
   * [Linux](writeups/htb/machines/Linux/README.md)
     * [Meow](writeups/htb/machines/Linux/Meow/Meow.md)
     * [Cap](writeups/htb/machines/Linux/Cap/Cap.md)
