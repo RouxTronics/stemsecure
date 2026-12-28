@@ -21,7 +21,7 @@ tags:
 
 ## Synopsis
 
-<img src="../../../../.gitbook/assets/Meow-1.png" alt="" height="200" width="200">
+<img src="attachments/Meow-1.png" alt="" height="200" width="200">
 
 > \[!summary] Meow is the introductory machine in Hack The Box's Starting Point track, designed to familiarize beginners with fundamental penetration testing workflows.
 >
@@ -119,7 +119,7 @@ telnet $TARGET
 **Connection Behavior:**\
 After issuing the command, there is an approximate **30-second delay** before the login prompt appears. This is often caused by the Telnet daemon performing a reverse DNS lookup on the connecting client. We can ignore it for now, but it is useful to note for future troubleshooting.
 
-![](../../../../.gitbook/assets/02.1-Enumeration.png)
+![](attachments/02.1-Enumeration.png)
 
 #### Credential Discovery
 
@@ -158,7 +158,7 @@ Password: (press Enter / leave blank)
 
 **Result:** 🎯 The system grants us immediate, unrestricted access.
 
-![](../../../../.gitbook/assets/03-Exploitation.png)
+![](attachments/03-Exploitation.png)
 
 ```bash
 whoami
@@ -242,6 +242,6 @@ root::18785:0:99999:7:::
 
 ## Conclusion
 
-![](../../../../.gitbook/assets/Meow.png)
+![](attachments/Meow.png)
 
 ***

@@ -9,6 +9,6 @@ writeups/htb/
   sherlocks/<Sherlock>/README.md
 ```
 
-Each writeup starts from the [Obsidian engagement template](../../field-manual/10-reporting.md#obsidian-engagement-note-template), gets filled in live during the engagement, then gets polished and copied here once the target retires.
+Each writeup starts from the [Obsidian engagement template](../field-manual/methodology/10-reporting.md#obsidian-engagement-note-template), gets filled in live during the engagement, then gets polished and copied here once the target retires.
 
 *(No writeups published yet — add machine/challenge/Sherlock folders here as they retire.)*

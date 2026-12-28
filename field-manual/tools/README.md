@@ -1,6 +1,6 @@
 # Tool Index
 
-One line per tool: what it's for, and the command you'd actually reach for. Full usage for each lives in the [Field Manual](../field-manual/README.md) phase pages — this is the lookup table.
+One line per tool: what it's for, and the command you'd actually reach for. Full usage for each lives in the [Field Manual](../methodology/README.md) phase pages — this is the lookup table.
 
 ## Recon
 
@@ -75,4 +75,4 @@ One line per tool: what it's for, and the command you'd actually reach for. Full
 | Tool | Purpose |
 | --- | --- |
 | SysReptor | Finding/report drafting, CVSS calculator, PDF rendering |
-| Obsidian | Live engagement notes during the test, from the template in [10 - Reporting](../field-manual/10-reporting.md) |
+| Obsidian | Live engagement notes during the test, from the template in [10 - Reporting](../methodology/10-reporting.md) |

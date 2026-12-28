@@ -196,7 +196,7 @@ status: in-progress
 ## Lessons Learned
 ```
 
-The published [writeup](../writeups/htb/README.md) is the version written afterward, once a machine retires.
+The published [writeup](../../writeups/README.md) is the version written afterward, once a machine retires.
 
 ---
 
