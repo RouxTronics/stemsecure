@@ -6,6 +6,6 @@
 
 | Machine | OS | Difficulty|
 | --- | --- | --- |
-| [cap](writeups/htb/machines/Cap/Cap.md) | Linux | Easy |
-| [Driver](writeups/htb/machines/Driver/Driver.md) | Windows | Easy |
-| [Meow](writeups/htb/machines/Meow/Meow.md) | Linux  | Very Easy |
+| [cap](htb/machines/Cap/Cap.md) | Linux | Easy |
+| [Driver](htb/machines/Driver/Driver.md) | Windows | Easy |
+| [Meow](htb/machines/Meow/Meow.md) | Linux  | Very Easy |
