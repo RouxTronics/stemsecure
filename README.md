@@ -7,7 +7,7 @@ Pentest field manual, tool index, certification prep notes, and writeups of reti
 ## Start here
 * [Field Manual](field-manual/methodology/README.md) — phase-by-phase pentest methodology (pre-engagement through reporting)
 * [Tools](field-manual/tools/README.md) — one-line purpose + canonical command per tool
-* [Writeups](writeups/htb/README.md) — retired HTB machines, challenges, Sherlocks
+* [Writeups](writeups/README.md) — retired HTB machines, challenges, Sherlocks
 
 ## How each writeup works
 
