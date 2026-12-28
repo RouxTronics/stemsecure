@@ -1,6 +1,6 @@
 # Tools
 
-One line per tool: what it's for, and the command you'd actually reach for. Full usage for each lives in the [Field Manual](../README.md) phase pages — this is the lookup table.
+One line per tool: what it's for, and the command you'd actually reach for. Full usage for each lives in the [Field Manual](../field-manual/README.md) phase pages — this is the lookup table.
 
 ## Recon
 

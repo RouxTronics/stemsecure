@@ -33,4 +33,4 @@
 - [LOLBAS](https://lolbas-project.github.io)
 - [revshells.com](https://www.revshells.com)
 
-*[← Back to Home](../../README.md)*
+*[← Back to Home](../README.md)*
